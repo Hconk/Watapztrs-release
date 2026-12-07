@@ -13,9 +13,9 @@
 
 | 在同一气泡中查看原文与译文 | 语音播放条下直接阅读转写与译文 | 集中查看对话、消息摘要和未读数 |
 | :---: | :---: | :---: |
-| <img src="https://raw.githubusercontent.com/OpenParallelUniverse/Watapztrs/3c6355208c64d96d184d9a82c86f7e520ba59b81/docs/screenshots/workspace/bilingual-chat.png" alt="在同一气泡中查看原文与译文" width="250"> | <img src="https://raw.githubusercontent.com/OpenParallelUniverse/Watapztrs/3c6355208c64d96d184d9a82c86f7e520ba59b81/docs/screenshots/workspace/voice-bubble.png" alt="语音播放条下直接阅读转写与译文" width="250"> | <img src="https://raw.githubusercontent.com/OpenParallelUniverse/Watapztrs/3c6355208c64d96d184d9a82c86f7e520ba59b81/docs/screenshots/workspace/chat-list.png" alt="集中查看对话、消息摘要和未读数" width="250"> |
+| <img src="docs/screenshots/bilingual-chat.png" alt="在同一气泡中查看原文与译文" width="250"> | <img src="docs/screenshots/voice-bubble.png" alt="语音播放条下直接阅读转写与译文" width="250"> | <img src="docs/screenshots/chat-list.png" alt="集中查看对话、消息摘要和未读数" width="250"> |
 
-> 本页图片来自源仓库的 Android 模拟器开发构建，使用离线演示联系人、消息和缓存，用于展示界面与操作入口。译文、转写和分段时间戳为演示内容；批量翻译及 AI 总结图为确认页，配对码为离线占位演示。真实配对、媒体收发和云端接口效果需按设备、账号及服务配置验证，安装包界面可能随版本调整。[查看截图说明](https://github.com/OpenParallelUniverse/Watapztrs/blob/3c6355208c64d96d184d9a82c86f7e520ba59b81/docs/UI.zh-CN.md)
+> 本页图片来自源仓库的 Android 模拟器开发构建，使用离线演示联系人、消息和缓存，用于展示界面与操作入口。译文、转写和分段时间戳为演示内容；批量翻译及 AI 总结图为确认页，配对码为离线占位演示。真实配对、媒体收发和云端接口效果需按设备、账号及服务配置验证，安装包界面可能随版本调整。[查看截图说明](docs/SCREENSHOTS.zh-CN.md)
 
 ## 你每天遇到的麻烦，可以少做几步
 
@@ -42,7 +42,7 @@
 
 | 原文与译文同屏对照 | 仅显示译文，需要时展开原文 |
 | :---: | :---: |
-| <img src="https://raw.githubusercontent.com/OpenParallelUniverse/Watapztrs/3c6355208c64d96d184d9a82c86f7e520ba59b81/docs/screenshots/workspace/bilingual-chat.png" alt="原文与译文同屏对照" width="290"> | <img src="https://raw.githubusercontent.com/OpenParallelUniverse/Watapztrs/3c6355208c64d96d184d9a82c86f7e520ba59b81/docs/screenshots/workspace/translation-only-chat.png" alt="仅显示译文，需要时展开原文" width="290"> |
+| <img src="docs/screenshots/bilingual-chat.png" alt="原文与译文同屏对照" width="290"> | <img src="docs/screenshots/translation-only-chat.png" alt="仅显示译文，需要时展开原文" width="290"> |
 
 **典型场景：** 客户连续发来规格、数量和交期，你可以在会话里顺着读完，遇到关键数字再对照原文，减少翻译工具来回切换造成的阅读中断。
 
@@ -57,7 +57,7 @@
 
 | 长按发送，先预览译文再采用 | 统一配置显示与发送前确认规则 |
 | :---: | :---: |
-| <img src="https://raw.githubusercontent.com/OpenParallelUniverse/Watapztrs/3c6355208c64d96d184d9a82c86f7e520ba59b81/docs/screenshots/workspace/composer-translation.png" alt="长按发送，先预览译文再采用" width="290"> | <img src="https://raw.githubusercontent.com/OpenParallelUniverse/Watapztrs/3c6355208c64d96d184d9a82c86f7e520ba59b81/docs/screenshots/workspace/translation-display-settings.png" alt="统一配置显示与发送前确认规则" width="290"> |
+| <img src="docs/screenshots/composer-translation.png" alt="长按发送，先预览译文再采用" width="290"> | <img src="docs/screenshots/translation-display-settings.png" alt="统一配置显示与发送前确认规则" width="290"> |
 
 **典型场景：** 回复报价或交期时，先用中文把信息写完整，再检查外语结果中的金额、单位和时间，确认表达后发出。翻译是辅助，关键交易信息仍应逐项核对。
 
@@ -74,7 +74,7 @@
 
 | 按需要选择翻译服务 | 每个会话独立配置语种和显示方式 |
 | :---: | :---: |
-| <img src="https://raw.githubusercontent.com/OpenParallelUniverse/Watapztrs/3c6355208c64d96d184d9a82c86f7e520ba59b81/docs/screenshots/workspace/translation-providers.png" alt="按需要选择翻译服务" width="290"> | <img src="https://raw.githubusercontent.com/OpenParallelUniverse/Watapztrs/3c6355208c64d96d184d9a82c86f7e520ba59b81/docs/screenshots/workspace/conversation-translation.png" alt="每个会话独立配置语种和显示方式" width="290"> |
+| <img src="docs/screenshots/translation-providers.png" alt="按需要选择翻译服务" width="290"> | <img src="docs/screenshots/conversation-translation.png" alt="每个会话独立配置语种和显示方式" width="290"> |
 
 对需要认真斟酌的消息，还可以进一步处理：
 
@@ -86,7 +86,7 @@
 
 | 同一消息查看多个接口的候选译文 | 确认中转语言与两段翻译路径 |
 | :---: | :---: |
-| <img src="https://raw.githubusercontent.com/OpenParallelUniverse/Watapztrs/3c6355208c64d96d184d9a82c86f7e520ba59b81/docs/screenshots/workspace/translation-comparison.png" alt="同一消息查看多个接口的候选译文" width="290"> | <img src="https://raw.githubusercontent.com/OpenParallelUniverse/Watapztrs/3c6355208c64d96d184d9a82c86f7e520ba59b81/docs/screenshots/workspace/translation-pivot.png" alt="确认中转语言与两段翻译路径" width="290"> |
+| <img src="docs/screenshots/translation-comparison.png" alt="同一消息查看多个接口的候选译文" width="290"> | <img src="docs/screenshots/translation-pivot.png" alt="确认中转语言与两段翻译路径" width="290"> |
 
 **典型场景：** 普通问候沿用默认接口，涉及产品术语的客户会话改用已配置的 AI 服务；重要消息再对比不同译文，减少手动搬运文本的步骤。
 
@@ -101,7 +101,7 @@
 
 | 批量开始前确认消息范围、接口与目标语种 | 按需启用或停用单个翻译服务 |
 | :---: | :---: |
-| <img src="https://raw.githubusercontent.com/OpenParallelUniverse/Watapztrs/3c6355208c64d96d184d9a82c86f7e520ba59b81/docs/screenshots/workspace/batch-translation.png" alt="批量开始前确认消息范围、接口与目标语种" width="290"> | <img src="https://raw.githubusercontent.com/OpenParallelUniverse/Watapztrs/3c6355208c64d96d184d9a82c86f7e520ba59b81/docs/screenshots/workspace/translation-service-toggle.png" alt="按需启用或停用单个翻译服务" width="290"> |
+| <img src="docs/screenshots/batch-translation.png" alt="批量开始前确认消息范围、接口与目标语种" width="290"> | <img src="docs/screenshots/translation-service-toggle.png" alt="按需启用或停用单个翻译服务" width="290"> |
 
 **效率价值：** 把“逐条选中、复制、翻译”的工作集中处理，回顾时更容易连续阅读。处理范围是本机已有记录，不能据此保证获取全部 WhatsApp 历史；联网请求仍消耗相应服务额度。
 
@@ -117,13 +117,13 @@
 
 | 在语音气泡里直接看转写原文与译文 | 带时间戳的分段文本与定位播放 |
 | :---: | :---: |
-| <img src="https://raw.githubusercontent.com/OpenParallelUniverse/Watapztrs/3c6355208c64d96d184d9a82c86f7e520ba59b81/docs/screenshots/workspace/voice-bubble.png" alt="在语音气泡里直接看转写原文与译文" width="290"> | <img src="https://raw.githubusercontent.com/OpenParallelUniverse/Watapztrs/3c6355208c64d96d184d9a82c86f7e520ba59b81/docs/screenshots/workspace/voice-segments.png" alt="带时间戳的分段文本与定位播放" width="290"> |
+| <img src="docs/screenshots/voice-bubble.png" alt="在语音气泡里直接看转写原文与译文" width="290"> | <img src="docs/screenshots/voice-segments.png" alt="带时间戳的分段文本与定位播放" width="290"> |
 
 转写服务独立于文字翻译配置，可选择 OpenAI、兼容 Whisper 的接口，以及讯飞极速录音转写大模型、录音文件转写标准版。
 
 | 选择独立的语音转写服务 | 讯飞极速版凭证配置 | 讯飞标准版凭证配置 |
 | :---: | :---: | :---: |
-| <img src="https://raw.githubusercontent.com/OpenParallelUniverse/Watapztrs/3c6355208c64d96d184d9a82c86f7e520ba59b81/docs/screenshots/workspace/speech-providers.png" alt="选择独立的语音转写服务" width="250"> | <img src="https://raw.githubusercontent.com/OpenParallelUniverse/Watapztrs/3c6355208c64d96d184d9a82c86f7e520ba59b81/docs/screenshots/workspace/speech-xfyun-speed.png" alt="讯飞极速版凭证配置" width="250"> | <img src="https://raw.githubusercontent.com/OpenParallelUniverse/Watapztrs/3c6355208c64d96d184d9a82c86f7e520ba59b81/docs/screenshots/workspace/speech-xfyun-standard.png" alt="讯飞标准版凭证配置" width="250"> |
+| <img src="docs/screenshots/speech-providers.png" alt="选择独立的语音转写服务" width="250"> | <img src="docs/screenshots/speech-xfyun-speed.png" alt="讯飞极速版凭证配置" width="250"> | <img src="docs/screenshots/speech-xfyun-standard.png" alt="讯飞标准版凭证配置" width="250"> |
 
 **典型场景：** 对方用语音交代多个要求，先读转写把握内容，再对不确定的片段定位重听。识别效果、语言覆盖和时间戳支持由服务决定；单条语音上限为 16 MiB，不以演示截图承诺全部语种效果。
 
@@ -135,7 +135,7 @@
 
 | 会话内展开悬浮快捷菜单 | 总结前核对范围、消息数量与接收服务 |
 | :---: | :---: |
-| <img src="https://raw.githubusercontent.com/OpenParallelUniverse/Watapztrs/3c6355208c64d96d184d9a82c86f7e520ba59b81/docs/screenshots/workspace/chat-shortcuts.png" alt="会话内展开悬浮快捷菜单" width="290"> | <img src="https://raw.githubusercontent.com/OpenParallelUniverse/Watapztrs/3c6355208c64d96d184d9a82c86f7e520ba59b81/docs/screenshots/workspace/ai-summary-scope.png" alt="总结前核对范围、消息数量与接收服务" width="290"> |
+| <img src="docs/screenshots/chat-shortcuts.png" alt="会话内展开悬浮快捷菜单" width="290"> | <img src="docs/screenshots/ai-summary-scope.png" alt="总结前核对范围、消息数量与接收服务" width="290"> |
 
 **效率价值：** 久未跟进的客户、较长的往来记录，可以先借助总结梳理内容，再回到原消息确认需求、报价和承诺。当前总结范围是本机文字，结果可在窗口中选中复制；这项功能需要主动发起，并不代替人工回复或自动完成客户跟进。
 
@@ -150,7 +150,7 @@
 
 | 联系人搜索、新增与本机备注入口 | 图片、拍照与文件附件菜单 | 按需开启后台消息提醒 |
 | :---: | :---: | :---: |
-| <img src="https://raw.githubusercontent.com/OpenParallelUniverse/Watapztrs/3c6355208c64d96d184d9a82c86f7e520ba59b81/docs/screenshots/workspace/contacts.png" alt="联系人搜索、新增与本机备注入口" width="250"> | <img src="https://raw.githubusercontent.com/OpenParallelUniverse/Watapztrs/3c6355208c64d96d184d9a82c86f7e520ba59b81/docs/screenshots/workspace/composer-attachments.png" alt="图片、拍照与文件附件菜单" width="250"> | <img src="https://raw.githubusercontent.com/OpenParallelUniverse/Watapztrs/3c6355208c64d96d184d9a82c86f7e520ba59b81/docs/screenshots/workspace/background-notifications.png" alt="按需开启后台消息提醒" width="250"> |
+| <img src="docs/screenshots/contacts.png" alt="联系人搜索、新增与本机备注入口" width="250"> | <img src="docs/screenshots/composer-attachments.png" alt="图片、拍照与文件附件菜单" width="250"> | <img src="docs/screenshots/background-notifications.png" alt="按需开启后台消息提醒" width="250"> |
 
 ## 08｜长时间阅读，也能调成顺眼的样子
 
@@ -158,7 +158,7 @@
 
 | 夜间深色主题中的双语会话 | 分别调节界面与聊天字号并实时预览 |
 | :---: | :---: |
-| <img src="https://raw.githubusercontent.com/OpenParallelUniverse/Watapztrs/3c6355208c64d96d184d9a82c86f7e520ba59b81/docs/screenshots/workspace/bilingual-dark.png" alt="夜间深色主题中的双语会话" width="290"> | <img src="https://raw.githubusercontent.com/OpenParallelUniverse/Watapztrs/3c6355208c64d96d184d9a82c86f7e520ba59b81/docs/screenshots/workspace/font-settings.png" alt="分别调节界面与聊天字号并实时预览" width="290"> |
+| <img src="docs/screenshots/bilingual-dark.png" alt="夜间深色主题中的双语会话" width="290"> | <img src="docs/screenshots/font-settings.png" alt="分别调节界面与聊天字号并实时预览" width="290"> |
 
 ## 从下载到第一条双语对话
 
@@ -170,7 +170,7 @@
 
 | 输入含国家区号的主手机号 | 在主手机完成配对；图中为离线演示码 |
 | :---: | :---: |
-| <img src="https://raw.githubusercontent.com/OpenParallelUniverse/Watapztrs/3c6355208c64d96d184d9a82c86f7e520ba59b81/docs/screenshots/workspace/pairing-phone.png" alt="输入含国家区号的主手机号" width="290"> | <img src="https://raw.githubusercontent.com/OpenParallelUniverse/Watapztrs/3c6355208c64d96d184d9a82c86f7e520ba59b81/docs/screenshots/workspace/pairing-code.png" alt="在主手机完成配对；图中为离线演示码" width="290"> |
+| <img src="docs/screenshots/pairing-phone.png" alt="输入含国家区号的主手机号" width="290"> | <img src="docs/screenshots/pairing-code.png" alt="在主手机完成配对；图中为离线演示码" width="290"> |
 
 ## 接口怎么配置？
 
