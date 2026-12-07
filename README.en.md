@@ -10,7 +10,7 @@ When a customer sends an inquiry in a foreign language, you copy it into a trans
 
 **Built for international trade, cross-border e-commerce, global customer support, and anyone using WhatsApp across languages every day.**
 
-[**Download Android Release**](https://github.com/Hconk/Watapztrs-release/releases/latest) · [Direct APK Download](https://github.com/Hconk/Watapztrs-release/releases/latest/download/chatbridge-universal.apk) · [All Releases](https://github.com/Hconk/Watapztrs-release/releases) · [Report an Issue](https://github.com/Hconk/Watapztrs-release/issues) · [Source Repository](https://github.com/OpenParallelUniverse/Watapztrs)
+[**Download Android Release (v1.3.0)**](https://github.com/Hconk/Watapztrs-release/releases/latest) · [Direct APK Download (`Watapztrs-1.3.0.apk`)](https://github.com/Hconk/Watapztrs-release/releases/download/v1.3.0/Watapztrs-1.3.0.apk) · [All Releases](https://github.com/Hconk/Watapztrs-release/releases) · [Report an Issue](https://github.com/Hconk/Watapztrs-release/issues) · [Source Repository](https://github.com/OpenParallelUniverse/Watapztrs)
 
 > Android 8.0 or later. Watapztrs is a third-party WhatsApp linked-device client and requires an existing official WhatsApp primary phone to link. Translation, speech transcription, and AI summarization require your own configured provider credentials; service fees and quotas are determined by each provider.
 
@@ -25,11 +25,11 @@ When a customer sends an inquiry in a foreign language, you copy it into a trans
 | Daily friction | How Watapztrs helps | Repetitive work reduced |
 | --- | --- | --- |
 | Copying every foreign message out to translate | In-bubble translation, auto-translate, original + translation side by side | Less app switching; compare text directly while reading |
-| Unsure if a translated reply sounds right before sending | Pre-send preview, editing, and multi-provider comparison | Less pasting back and forth between translation windows |
+| Unsure if a translated reply sounds right before sending | Pre-send preview, editing, multi-provider comparison, and AI Reply Assistant | Less pasting back and forth and rewriting across translator windows |
 | Global customers speaking different languages | Per-chat provider and language overrides | Less changing global translation settings repeatedly |
 | Hard-to-catch voice notes requiring full replays | Voice transcription, transcript translation, and timestamped playback | Jump straight from text to the exact audio segment |
 | Tedious one-by-one translation for older chats | Batch translation for a single chat or all local text in the active account | Fewer manual taps and duplicate API calls |
-| Scrolling back from the top before following up | On-demand AI summarization | Helps digest long threads before verifying details in the original messages |
+| Scrolling back from the top before following up | In-chat incremental AI summary, Q&A details, and customer insights | Digest long threads and query local history before checking originals |
 | Visual fatigue from long bilingual threads | Translation-only mode, separate font sizes, and light/dark themes | Customize the reading layout to your preference |
 
 These gains come from cutting out manual steps; actual time saved depends on message volume, network conditions, and your chosen providers.
@@ -57,6 +57,7 @@ After typing your message, **long-press the send button** to open the translatio
 - Compare phrasing across multiple configured and enabled providers before sending.
 - **Translation Display & Sending** offers rules such as direct Chinese-to-English translation and pre-send confirmation prompts, which can also be overridden per chat.
 - Messages sent via the preview flow retain your original pre-translation text and provider metadata in the local bubble so you can review what you wrote.
+- **AI Reply Assistant**: Configure global rules under **Settings -> AI Auto Reply Assistant** or override rules per chat under **More -> AI Reply Assistant & Rules**. Generate bilingual reply drafts from recent history and business rules, switch tones (e.g., professional & thorough, concise & direct, polite decline), and edit both languages before sending.
 
 | Long-press send to preview before using | Configure display and pre-send confirmation rules |
 | :---: | :---: |
@@ -71,8 +72,8 @@ One global setting rarely fits every conversation. Under **More -> Chat Translat
 | Translation option | How it works |
 | --- | --- |
 | Google Cloud, Microsoft Translator, DeepL, Yandex Cloud, Volcano Engine | Connect your own provisioned machine translation API |
-| OpenAI, DeepSeek, Qwen, GLM | Translate using your configured LLM API |
-| Custom compatible endpoint | Connect an OpenAI-compatible API, including qualifying self-hosted models |
+| OpenAI, OpenRouter, DeepSeek, Qwen, GLM | Translate using your configured LLM API; OpenRouter lets one API key switch across multiple models |
+| Custom compatible endpoints | Connect OpenAI-compatible APIs (including self-hosted models), with custom names and multiple saved profiles |
 | Google Translate Web | Opens the web page from settings for manual paste; separate from automated API translation |
 
 | Choose a translation provider as needed | Configure languages and display mode per chat |
@@ -122,7 +123,7 @@ When a customer sends a voice note while you are commuting, in a meeting, or som
 | :---: | :---: |
 | <img src="docs/screenshots/voice-bubble.png" alt="View transcript and translation inside the voice bubble" width="290"> | <img src="docs/screenshots/voice-segments.png" alt="Timestamped text segments with seek-to-play" width="290"> |
 
-Speech transcription is configured independently from text translation. Supported options include OpenAI, Whisper-compatible endpoints, iFlytek Fast Transcription LLM, and iFlytek Standard File Transcription.
+Speech transcription is configured independently from text translation. Supported options include OpenAI, OpenRouter (GPT audio / Whisper), multiple named custom transcription endpoints, iFlytek Fast Transcription LLM, and iFlytek Standard File Transcription.
 
 | Choose a dedicated transcription provider | iFlytek Fast credentials setup | iFlytek Standard credentials setup |
 | :---: | :---: | :---: |
@@ -134,7 +135,11 @@ Speech transcription is configured independently from text translation. Supporte
 
 A semi-transparent floating button inside the chat can be dragged and docked to the screen edge; tap it to expand quick actions. You can customize item order and pick the AI provider for summaries under **Settings -> Chat Quick Actions**.
 
-Tap **AI Summary** manually to summarize all local text messages in the current chat or across all local text chats in the active account. Before sending, the confirmation screen displays the message count, destination service domain, and model.
+Tap **AI Summary** manually to run a full or incremental summary for the current chat, or summarize across all local chats in the active account. Before sending, the confirmation screen displays the message count, destination service domain, and model.
+
+- **In-chat summary card bubbles**: Per-chat summaries appear as system-style AI summary cards right inside the chat timeline, showing a concise digest that opens into a full detail sheet.
+- **Incremental summaries**: Follow-up summaries build on the previous summary plus newly arrived messages, avoiding repeated re-reading of older history.
+- **Conversation stats & AI Q&A details**: Tap a summary card to inspect message stats and stage indicators, or ask AI questions grounded in local chat history.
 
 | Expand the floating quick-action menu in chat | Confirm scope, message count & target service first |
 | :---: | :---: |
@@ -147,8 +152,9 @@ Tap **AI Summary** manually to summarize all local text messages in the current 
 Beyond translation, Watapztrs covers the essentials of daily messaging:
 
 - **Separate chat and contact views**: Browse message previews and unread counts, search contacts, save local notes, and open chats.
-- **Images, camera, and file attachments**: Tap the `+` button in the composer for attachments, and switch between the emoji panel and keyboard.
-- **Message status & local history**: Track sent, delivered, and read indicators and review saved records. Group receipts reflect when a member triggers a status; available history depends on primary phone sync.
+- **Customer profile & trade helpers**: Under **More -> Customer Details & Analysis**, maintain customer name, notes, country/region, time zone and local time, settlement currency, and customer tags; check Frankfurter reference exchange rates with built-in conversion; and run AI customer insights on demand.
+- **Images, camera, and file attachments**: View incoming images, tap the `+` button in the composer for image, camera, or file attachments, and switch between the emoji panel and keyboard.
+- **Message forwarding & receipts**: Long-press a message and tap **Forward** to open the target chat picker directly, with multi-select and range forwarding support; track sent, delivered, and read indicators (group receipts reflect when a member triggers a status; available history depends on primary phone sync).
 - **Optional background notifications**: Enable in settings and grant notification permission; alerts display message counts only. Disabled by default, and delivery reliability depends on system background and battery-optimization policies.
 
 | Contact search, creation & local notes | Image, camera & file attachment menu | Optional background message alerts |
@@ -165,7 +171,7 @@ Under **Settings -> Appearance**, switch between Light, Dark, or Follow System. 
 
 ## From download to your first bilingual chat
 
-1. **Download and install.** Open the [latest release](https://github.com/Hconk/Watapztrs-release/releases/latest) and download `chatbridge-universal.apk` from Assets, or use the [direct APK download](https://github.com/Hconk/Watapztrs-release/releases/latest/download/chatbridge-universal.apk). Requires Android 8.0 or later; the universal APK bundles `arm64-v8a`, `armeabi-v7a`, `x86_64`, and `x86` so no ABI selection is needed. Allow installation from the source when prompted, and verify checksums using `SHA256SUMS` on the release page.
+1. **Download and install.** Open the [latest release](https://github.com/Hconk/Watapztrs-release/releases/latest) and download `Watapztrs-<version>.apk` from Assets (currently `Watapztrs-1.3.0.apk`), or use the [direct v1.3.0 APK download](https://github.com/Hconk/Watapztrs-release/releases/download/v1.3.0/Watapztrs-1.3.0.apk). Requires Android 8.0 or later; the universal APK bundles `arm64-v8a`, `armeabi-v7a`, `x86_64`, and `x86` so no ABI selection is needed. Allow installation from the source when prompted, and verify checksums using `SHA256SUMS` on the release page (older releases up to `v1.2.0` used `chatbridge-universal.apk`).
 2. **Link WhatsApp.** Open **Connect or Restore Session** in Settings, then scan the QR code from **Linked Devices** in official WhatsApp on your primary phone—or choose phone-number pairing code and complete linking on your primary phone.
 3. **Configure a translation provider.** Go to **Settings -> Configure Translation Services**, enter your credentials, run **Test Connection**, and choose a default provider. Common language codes include `auto`, `zh-Hans`, `zh-Hant`, `en`, and `ja`.
 4. **Test with one chat.** Add a test contact or enter a chat address using `+<country code><phone number>`, set the target language in Chat Translation, and try both bubble translation and long-press send preview.
@@ -181,8 +187,8 @@ Under **Settings -> Appearance**, switch between Light, Dark, or Follow System. 
 | --- | --- |
 | Google Cloud, Microsoft Translator, DeepL | Translation API key for the platform, plus region or extra fields where required |
 | Yandex Cloud, Volcano Engine | API key or access key, along with required resource fields such as Folder ID |
-| OpenAI, DeepSeek, Qwen, GLM, Custom compatible | HTTPS endpoint URL, model ID, and API key |
-| OpenAI or Whisper-compatible transcription | Audio-capable HTTPS API URL, actual model ID, and API key |
+| OpenAI, OpenRouter, DeepSeek, Qwen, GLM, Custom compatible profiles | HTTPS endpoint URL, model ID, and API key; custom endpoints support custom names and multiple profiles |
+| OpenAI, OpenRouter, or Custom compatible transcription | Audio-capable HTTPS API URL, actual model ID, and API key |
 | iFlytek Fast Transcription LLM | AppID, API Key, and API Secret |
 | iFlytek Standard File Transcription | AppID and SecretKey |
 
@@ -192,12 +198,13 @@ Under **Settings -> Appearance**, switch between Light, Dark, or Follow System. 
 
 - **Data sent to providers**: Translation sends the text being translated to your chosen service, and manual transcription uploads the selected audio. When manual precision context or AI summary is used, relevant chat text is also sent to the selected service—review the on-screen confirmation before submitting. Translation and transcription credentials are stored separately, with keys encrypted via Android Keystore.
 - **Local data**: Contact notes, message records, translations, and transcription caches live locally on the device; caching does not mean full offline functionality. Back up important local messages, settings, and session details before uninstalling.
-- **Upgrades**: Official releases with matching package name and signing key can be installed over an existing version. If a signature mismatch occurs, keep the existing app and check **Settings -> About**; builds tagged `-ci.` may use a debug signing key.
+- **Upgrades & in-app updates**: Official releases with matching package name and signing key can be installed over an existing version. Check for new releases, skip a version, or download and verify updates in-app under **Settings -> Check for Updates / Auto Check Updates**; release APKs starting from `v1.3.0` are named `Watapztrs-<version>.apk` (with compatibility for legacy `chatbridge-universal.apk` builds). If a signature mismatch occurs, keep the existing app and check **Settings -> About**; builds tagged `-ci.` may use a debug signing key.
+- **Anonymous usage analytics**: Includes self-hosted Umami anonymous usage analytics covering screen visits and feature duration only (no chat contents or contacts). You can turn it off anytime under **Settings -> Anonymous Usage Analytics**.
 - **Troubleshooting**: If translation fails, run **Test Connection** first and check credentials, model ID, language permissions, and remaining quota. If transcription is still running, return to the message later to check status. For missing notifications, verify notification permission and system battery optimization settings.
 - **Feedback**: Include the version from **Settings -> About**, your Android version, and reproduction steps. Never post API keys, pairing codes, or customer chat contents in Issues.
 - **Linked accounts**: Watapztrs is not affiliated with WhatsApp or Meta. WhatsApp may restrict accounts linked to third-party clients; consider testing with a separate test account first.
 
-Customer tags, quick-reply templates, to-do reminders, cross-device sync, and automated AI reception remain on the [development roadmap (Chinese)](https://github.com/OpenParallelUniverse/Watapztrs/blob/main/docs/ROADMAP.zh-CN.md) and are not part of the current release feature set.
+Quick-reply templates, to-do reminders, cross-device sync, and automated AI reception remain on the [development roadmap (Chinese)](https://github.com/OpenParallelUniverse/Watapztrs/blob/main/docs/ROADMAP.zh-CN.md) and are not part of the current release feature set.
 
 ## Spend your time on the conversation itself
 
