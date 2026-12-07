@@ -1,5 +1,7 @@
 # 界面截图说明
 
+简体中文 | [English](SCREENSHOTS.en.md)
+
 本仓库 README 使用的 25 张功能截图均保存在公开仓库的 `docs/screenshots/` 目录，通过相对路径引用，无需访问源仓库或登录 GitHub。
 
 图片取自 Watapztrs 源仓库提交 `3c6355208c64d96d184d9a82c86f7e520ba59b81` 的 Android 模拟器开发构建，使用离线演示联系人、消息和本机缓存。它们用于展示界面与操作入口，并非真实客户资料。
