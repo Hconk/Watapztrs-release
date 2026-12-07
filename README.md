@@ -16,6 +16,14 @@ Watapztrs 是一个第三方 WhatsApp 关联设备客户端，面向需要跨语
 | 聊天工作台 | 独立的对话、联系人和设置。支持本机联系人备注、历史记录、后台消息提醒和快捷操作。可手动发起 AI 总结。 |
 | 界面与可读性 | 支持浅色、夜间深色和跟随系统，界面和聊天字号可分别调节。 |
 
+## 界面预览
+
+| 双语会话 | 语音播放与转写 | 翻译服务 |
+| --- | --- | --- |
+| ![对话中的原文和译文](docs/screenshots/bilingual-chat.png) | ![语音播放条与转写译文](docs/screenshots/voice-bubble.png) | ![可选翻译服务](docs/screenshots/translation-providers.png) |
+
+截图来自模拟器，使用离线演示数据。
+
 ## 安装与关联
 
 1. 在 [Releases](https://github.com/Hconk/Watapztrs-release/releases) 打开最新正式版，在 Assets 中下载 `chatbridge-universal.apk`。应用最低支持 Android 8.0，通用包包含 arm64-v8a、armeabi-v7a、x86_64 和 x86。
