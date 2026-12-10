@@ -10,7 +10,7 @@
 
 **适合外贸业务、跨境电商、海外客户支持，以及日常需要用 WhatsApp 跨语言交流的用户。**
 
-[**立即下载 Android 正式版 (v1.3.7)**](https://github.com/Hconk/Watapztrs-release/releases/latest) · [直接下载 APK (`Watapztrs-1.3.7.apk`)](https://github.com/Hconk/Watapztrs-release/releases/download/v1.3.7/Watapztrs-1.3.7.apk) · [全部版本](https://github.com/Hconk/Watapztrs-release/releases) · [反馈问题](https://github.com/Hconk/Watapztrs-release/issues) · [源仓库](https://github.com/OpenParallelUniverse/Watapztrs)
+[**立即下载 Android 正式版 (v1.3.8)**](https://github.com/Hconk/Watapztrs-release/releases/latest) · [直接下载 APK (`Watapztrs-1.3.8.apk`)](https://github.com/Hconk/Watapztrs-release/releases/download/v1.3.8/Watapztrs-1.3.8.apk) · [全部版本](https://github.com/Hconk/Watapztrs-release/releases) · [反馈问题](https://github.com/Hconk/Watapztrs-release/issues) · [源仓库](https://github.com/OpenParallelUniverse/Watapztrs)
 
 > Android 8.0 及以上。Watapztrs 是第三方 WhatsApp 关联设备客户端，需要已有的官方 WhatsApp 主手机完成关联；翻译、转写和 AI 总结需自行配置对应服务，服务费用及额度由提供商决定。
 
@@ -171,7 +171,7 @@
 
 ## 从下载到第一条双语对话
 
-1. **下载并安装。** 打开[最新正式版](https://github.com/Hconk/Watapztrs-release/releases/latest)，在 Assets 中下载 `Watapztrs-<版本号>.apk`（当前最新为 `Watapztrs-1.3.7.apk`），也可[直接下载 v1.3.7 APK](https://github.com/Hconk/Watapztrs-release/releases/download/v1.3.7/Watapztrs-1.3.7.apk)。最低支持 Android 8.0，通用包包含 arm64-v8a、armeabi-v7a、x86_64 和 x86；无需自行选择架构。按系统提示允许对应来源安装，发布页的 `SHA256SUMS` 可用于校验文件（`v1.2.0` 及更早旧版本安装包名为 `chatbridge-universal.apk`）。
+1. **下载并安装。** 打开[最新正式版](https://github.com/Hconk/Watapztrs-release/releases/latest)，在 Assets 中下载 `Watapztrs-<版本号>.apk`（当前最新为 `Watapztrs-1.3.8.apk`），也可[直接下载 v1.3.8 APK](https://github.com/Hconk/Watapztrs-release/releases/download/v1.3.8/Watapztrs-1.3.8.apk)。最低支持 Android 8.0，通用包包含 arm64-v8a、armeabi-v7a、x86_64 和 x86；无需自行选择架构。按系统提示允许对应来源安装，发布页的 `SHA256SUMS` 可用于校验文件（`v1.2.0` 及更早旧版本安装包名为 `chatbridge-universal.apk`）。
 2. **关联 WhatsApp。** 在设置中打开「连接或恢复会话」，用另一台运行官方 WhatsApp 的主手机，在「已关联的设备」中扫描二维码；也可以选择手机号配对码，按提示在主手机完成关联。
 3. **配置翻译接口。** 在「设置 → 配置翻译服务」填写凭证并测试连接，选择默认接口。常用语种代码包括 `auto`、`zh-Hans`、`zh-Hant`、`en` 和 `ja`。
 4. **先试一个会话。** 按「+国家区号手机号」添加测试联系人或填写聊天地址，在会话翻译中设定目标语言，尝试气泡翻译和长按发送预览。
